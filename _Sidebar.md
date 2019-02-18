@@ -9,6 +9,6 @@
 ## 相關資源
 
 * [上課須知](forStudent)
-* [GIT 的用法](git)
-* [SHELL 指令](shell)
+* [Git 的用法](git)
+* [Shell 指令](shell)
 
