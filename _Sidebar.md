@@ -3,5 +3,5 @@
 * [網站設計進階](https://github.com/cccbook/nodejs/wiki)
 * [計算機結構](https://github.com/cccbook/co/wiki)
 * [系統程式](https://github.com/cccbook/sp/wiki)
-* [軟體工程與演算法](https://github.com/cccbook/sejs/wiki)
+* [軟體工程](https://github.com/cccbook/sejs/wiki)
 * [人工智慧](https://github.com/cccbook/aijs/wiki)
