@@ -5,3 +5,8 @@
 * [系統程式](https://github.com/cccbook/sp/wiki)
 * [軟體工程](https://github.com/cccbook/sejs/wiki)
 * [人工智慧](https://github.com/cccbook/aijs/wiki)
+
+## 相關資源
+
+* [上課須知](forStudent)
+* [GIT](git)
