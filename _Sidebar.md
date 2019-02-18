@@ -9,4 +9,4 @@
 ## 相關資源
 
 * [上課須知](forStudent)
-* [GIT](git)
+* [GIT 的用法](git)
