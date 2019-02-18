@@ -2,9 +2,9 @@
 
 課程              |  範例                       | 作業
 -----------------|-----------------------------|-------------------------
-[網頁設計](https://github.com/cccbook/web/wiki)  | [code](https://github.com/cccbook/web/) | [習題](https://github.com/cccnqu/web107b/)
-[網站設計進階](https://github.com/cccbook/nodejs/wiki)  | [code](https://github.com/cccbook/nodejs/) | [習題](https://github.com/cccnqu/ws107b/)
-[計算機結構](https://github.com/cccbook/co/wiki)  | [code](https://github.com/cccbook/co/) | [習題](https://github.com/cccnqu/co107b/)
+[網頁設計](https://github.com/cccbook/web/wiki)  | [code](https://github.com/cccbook/web/) | [習題](https://github.com/cccnqu/wd107b/)
+[網站設計進階](https://github.com/cccbook/nodejs/wiki)  | [code](https://github.com/cccbook/nodejs/) | [習題](https://github.com/cccnqu/ws107a/)
+[計算機結構](https://github.com/cccbook/co/wiki)  | [code](https://github.com/cccbook/co/) | [習題](https://github.com/cccnqu/co107a/)
 [系統程式](https://github.com/cccbook/sp/wiki)  | [code](https://github.com/cccbook/sp/) | [習題](https://github.com/cccnqu/sp107b/)
-[軟體工程](https://github.com/cccbook/sejs/wiki)  | [code](https://github.com/cccbook/sejs/) | [習題](https://github.com/cccnqu/se107b/)
+[軟體工程](https://github.com/cccbook/sejs/wiki)  | [code](https://github.com/cccbook/sejs/) | [習題](https://github.com/cccnqu/se107a/)
 [人工智慧](https://github.com/cccbook/aijs/wiki)  | [code](https://github.com/cccbook/aijs/) | [習題](https://github.com/cccnqu/ai107b/)
