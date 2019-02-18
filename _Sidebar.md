@@ -10,3 +10,5 @@
 
 * [上課須知](forStudent)
 * [GIT 的用法](git)
+* [SHELL 指令](shell)
+
