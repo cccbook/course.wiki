@@ -92,6 +92,12 @@ $ git pull upstream master
 $ git push origin master
 ```
 
+## 用 github 架站 -- github pages
+
+到你 github 專案的 setting (例如 https://github.com/ccckmit/wd107b/settings ) 裏，找到 GitHub Pages 那一段，在 source 點選成 master branch ，然後該頁會從新整理後，出現一個像 https://ccckmit.github.io/wd107b/ 這樣的網址，這樣你的網站就公開在網路上了。
+
+接著將路徑（例如exercise/ccc.html）補在公開站後面，變成 https://ccckmit.github.io/wd107b/exercise/ccc.html ，這樣就可以看到網頁了！
+
 ## 圖形介面
 
 * [GitKraken – 好用的垮平台Git GUI](https://wordpress.lokidea.com/blog/1624/gitkraken-%E5%A5%BD%E7%94%A8%E7%9A%84%E5%9E%AE%E5%B9%B3%E5%8F%B0git-gui/)
