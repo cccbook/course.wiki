@@ -1,4 +1,10 @@
-# 教學方法
+## 教學工具
+
+* https://www.facebook.com/cws.0912519373/posts/2508658322491554
+    * 什麼，學校沒有廣播器？蝦，學校都用筆電和平板上課沒法投影？WebRTC超簡單，克隆瀏覽器安裝此外掛後就能用瀏覽器分享你的電腦桌面，超級簡單 https://chrome.google.com/webstore/detail/webrtc-desktop-sharing/nkemblooioekjnpfekmjhpgkackcajhg?utm_source=chrome-ntp-icon
+
+
+## 教學方法
 
 * https://www.facebook.com/ccckmit/posts/10156841979026893
 
