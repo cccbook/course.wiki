@@ -9,6 +9,7 @@
 ## 相關資源
 
 * [上課須知](forStudent)
+* [教室環境](e320)
 * [Git 的用法](git)
 * [Shell 指令](shell)
 * [學習方法](method)
