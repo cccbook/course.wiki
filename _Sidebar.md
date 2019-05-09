@@ -12,6 +12,7 @@
 * [教室環境](e320)
 * [Git 的用法](git)
 * [Shell 指令](shell)
+* [VsCode 開發環境](vscode)
 * [學習方法](method)
 * [教學方法](teach)
 * [師生對話](talk)
