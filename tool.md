@@ -7,6 +7,8 @@
 
 ## Markdown
 
+* HackMD book mode
+    * https://hackmd.io/c/tutorials-tw/%2Fs%2Fhow-to-create-book-tw
 * https://github.com/apps/texify
     * 可以寫 tex.md 然後自動轉為 svg 數學式的附加功能！
 
