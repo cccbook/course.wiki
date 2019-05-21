@@ -130,4 +130,8 @@ DOS 指令 | Shell 指令 | 說明 | 範例 | 範例解說
 dir | ls | directory | dir | 顯示目前資料夾中的檔案與子資料夾
  d: | 無磁碟機概念 | 切換磁碟機 | d: | 切換到 d 槽
 
+## 進階參考
+
+* [命令列的藝術](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh-Hant.md)
+
 
