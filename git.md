@@ -94,6 +94,10 @@ $ git push origin master
 
 ## 用 github 架站 -- github pages
 
+最新作法請參考 -- https://pages.github.com/
+
+以下是舊的做法，應該還是可以用：
+
 到你 github 專案的 setting (例如 https://github.com/ccckmit/wd107b/settings ) 裏，找到 GitHub Pages 那一段，在 source 點選成 master branch ，然後該頁會從新整理後，出現一個像 https://ccckmit.github.io/wd107b/ 這樣的網址，這樣你的網站就公開在網路上了。
 
 接著將路徑（例如exercise/ccc.html）補在公開站後面，變成 https://ccckmit.github.io/wd107b/exercise/ccc.html ，這樣就可以看到網頁了！
