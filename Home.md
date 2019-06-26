@@ -1,6 +1,6 @@
 # 陳鍾誠的課程 -- 金門大學
 
-學期  | 課程              |  教師示範專案               | 學生課堂專案             | 注意事項
+學期  | 教材電子書       |  教師示範專案               | 學生課堂專案             | 注意事項
 ------|-----------------|-----------------------------|-------------------------|-------------------------------
 一下 | [網頁設計](https://gitlab.com/ccckmit/js/wikis/frontend)  | [web](https://github.com/cccbook/web/) | [wd107b](https://github.com/cccnqu/wd107b/) | HTML + CSS + JavaScript
 二上 | [網站設計進階](https://gitlab.com/ccckmit/js/wikis/backend)  | [nodejs](https://github.com/cccbook/nodejs/) | [ws108a](https://github.com/cccnqu/ws108a/) | 採用 node.js，應先修過網頁設計
