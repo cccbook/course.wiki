@@ -1,10 +1,10 @@
 ## 陳鍾誠的課程
-* [網頁設計](https://github.com/cccbook/web/wiki)
-* [網站設計進階](https://github.com/cccbook/nodejs/wiki)
-* [計算機結構](https://github.com/cccbook/co/wiki)
-* [系統程式](https://github.com/cccbook/sp/wiki)
-* [軟體工程](https://github.com/cccbook/sejs/wiki)
-* [人工智慧](https://github.com/cccbook/aijs/wiki)
+* [網頁設計](https://gitlab.com/ccckmit/js/wikis/frontend)
+* [網站設計進階](https://gitlab.com/ccckmit/js/wikis/backend)
+* [計算機結構](https://gitlab.com/ccckmit/nand2c/wikis/home)
+* [系統程式](https://gitlab.com/ccckmit/nand2c/wikis/home)
+* [軟體工程](https://gitlab.com/ccckmit/js/wikis/se) & [演算法](https://gitlab.com/ccckmit/js/wikis/algorithm)
+* [人工智慧](https://gitlab.com/ccckmit/aijs/wikis/home)
 
 ## 相關資源
 
